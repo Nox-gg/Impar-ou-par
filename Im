@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main(){
+
+int i = 0;
+
+while (i <= 10)
+{
+if (i % 2 != 0)         //para mudar o de impar para par é só mudar a pontuação de != para ==//
+{
+printf("O numero %d e impar!\n",i);  //NÃO ESQUEÇA DE MUDAR O NOME TAMBÉM//  
+}
+
+i++;
+
+}
+
+return 0;
+}
